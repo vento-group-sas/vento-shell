@@ -1,12 +1,20 @@
-# Reglas de trabajo en vento-shell
+# Trabajo en Vento Shell
 
-## Lectura obligatoria antes de trabajar
+## Al retomar
 
-- **Primera lectura sustantiva:** antes de investigar, consultar fuentes del repositorio, modificar código, diseñar cambios, ejecutar validaciones o continuar una implementación de VENTO OS, abrir y leer íntegramente `docs/VENTO_OS_PLAN_OPERATIVO_IMPLEMENTACION_GLOBAL.md` en su revisión vigente. Este documento es el punto de entrada operativo para `vento-shell` y para el trabajo multi-repositorio coordinado desde aquí. Mencionar el archivo sin leerlo no satisface esta regla.
-- Si el plan no está disponible o no puede leerse por completo, **no continuar con decisiones ni cambios** basados en su supuesto contenido: registrar el bloqueo y conservar el estado del trabajo.
-- Tras la lectura inicial, contrastar `docs/plan-canonico/modular/01_PROTOCOLO.md`, `90_ORDEN_DE_IMPLEMENTACION.md`, las políticas, la tarea propietaria, la frontera de paquetes y la evidencia física vigente. Verificar repositorios, autorizaciones y requisitos reales antes de operar.
-- Esta es una **prioridad de consulta**, no una transferencia de autoridad. El plan operativo no reemplaza tareas, registro 04A, gates, autorizaciones físicas ni el lifecycle, y no habilita cambios por sí solo.
-- No sustituir el plan ni el estado observado por memoria, resúmenes de conversación o iniciadores históricos. Los estados y snapshots del documento son cortes fechados, no pruebas vigentes.
+1. Lee [STATUS](STATUS.md) y abre el issue activo. Contrasta el estado con [Projects](https://github.com/orgs/vento-group-sas/projects/1).
+2. Verifica rama, código, entorno y evidencia pertinente. Consulta [arquitectura](ARCHITECTURE.md) si cambia algún contrato.
+3. Trabaja en una sola tarea. Shell atiende lo indispensable para Pass. Respeta la [pausa de otros módulos](ROADMAP.md).
+4. Para trabajo canónico consulta el protocolo, el orden de implementación, la tarea propietaria y sus controles aplicables en [plan-canonico](docs/plan-canonico/). Conserva las autorizaciones y validaciones técnicas. Consulta el archivo solo para investigar antecedentes.
+
+## Seguimiento
+
+- Pendiente recoge candidatos. Próximo admite cinco tareas definidas. En desarrollo admite una. Validación admite tres. Terminado exige evidencia y criterios satisfechos.
+- En cada issue identifica módulo, prioridad P0–P3, tipo y criterios comprobables. Actualiza el cuerpo con resultados y bloqueos. Enlaza pruebas y cambios. Evita diarios de sesión.
+- Al cerrar, comprueba el tablero y sustituye lo obsoleto en STATUS. Actualiza la ruta o la arquitectura solo si cambia una decisión. Evita crear planes fechados o duplicar el historial de Git.
+- Mantén fuera de alcance refactorizaciones generales, integraciones futuras y cambios remotos sin autorización. Nunca copies credenciales o datos personales a los issues.
+
+## Controles técnicos
 
 - Todo trabajo de Supabase para VENTO se crea, versiona y ejecuta desde este repositorio.
 - Antes de preparar un commit, inspeccionar `git status --short` y separar cambios ajenos al alcance activo.

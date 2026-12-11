@@ -1,38 +1,22 @@
-﻿# Vento Shell
+# Vento OS · Shell
 
-Vento Shell es la plataforma central del ecosistema Vento OS.
+[**Retomar el trabajo**](STATUS.md) · [Tablero de desarrollo](https://github.com/orgs/vento-group-sas/projects/1) · [Arquitectura](ARCHITECTURE.md) · [Ruta](ROADMAP.md) · [Reglas para agentes](AGENTS.md)
 
-## Responsabilidad
+Shell coordina la infraestructura compartida. El primer objetivo comercial es completar una compra en Pass y atenderla desde Pass Admin.
 
-- Supabase como fuente canonica de migraciones, RLS, RPCs, Edge Functions, storage y permisos.
-- Auth/SSO, app access, guards y contratos compartidos.
-- Estándares de AppShell/UI comunes para las apps.
-- Documentación maestra del estado del ecosistema.
+| Pregunta | Dónde responderla |
+|---|---|
+| ¿Qué hacemos ahora? | STATUS enlaza la tarea activa. |
+| ¿Qué falta para cerrarla? | Criterios y pruebas del issue. |
+| ¿En qué orden trabajamos? | Projects ordena tareas. ROADMAP ordena módulos. |
+| ¿Por qué cambió algo? | Historial de Git y decisiones en el issue. |
 
-Las apps de negocio no deben crear migraciones paralelas para tablas compartidas. Cualquier cambio de base de datos del ecosistema se crea y corre desde este repo.
+## Desarrollo local
 
-## Documentación vigente
+Ejecuta `npm install` y después `npm run dev`. Comprueba el entorno antes de conectar servicios.
 
-- `docs/ESTADO-ACTUAL-ECOSISTEMA-2026-05-28.md`
-- `docs/ARQUITECTURA-MIGRACIONES-CENTRALIZADAS.md`
-- `docs/APP-SHELL-ESTANDARES.md`
-- `supabase/MIGRATION_MANIFEST.md`
+## Referencias técnicas
 
-Los planes antiguos en `docs/` quedan como contexto histórico si contradicen el estado actual.
+[Interfaz](docs/APP-SHELL-ESTANDARES.md) · [Migraciones](docs/ARQUITECTURA-MIGRACIONES-CENTRALIZADAS.md) · [Archivo histórico](docs/archive/)
 
-## Desarrollo
-
-```bash
-npm install
-npm run dev
-```
-
-## Supabase
-
-Migraciones:
-
-```bash
-npx supabase db push
-```
-
-Edge Functions y secrets también se gestionan desde este repo.
+Los planes anteriores conservan el contexto de sus fechas. Para priorizar trabajo usa el tablero vigente.
